@@ -1,3 +1,6 @@
-# Mobile-Application-Labs
-This repository contains my individual lab work for the Mobile Application Programming course.
+# CSC 402 Lab Tasks
+
+- **Name:** Narjes Ali Al Saeed
+- **Student ID:** 2240001195
+- **Section:** 01
 
